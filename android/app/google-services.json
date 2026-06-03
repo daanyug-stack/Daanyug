@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "529032512707",
+    "project_id": "daanyug-513b3",
+    "storage_bucket": "daanyug-513b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529032512707:android:4c9d8a120232c427498e76",
+        "android_client_info": {
+          "package_name": "com.daanyug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB628DL5VDTfznrNT2Kw7L3_BZ674QJW5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
